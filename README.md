@@ -9,7 +9,7 @@ bounty [Late Again: Funniest One-Line Excuse](https://make.fun/bounty/u-gentle-m
 
 ## The entry
 
-> Sorry I'm late — my satnav sent me to an office-supply shop instead of the office, and I bought a stapler before I noticed.
+> Sorry I'm late — my satnav sent me to an office-supply shop instead of the office, and I walked out with a stapler.
 
 ## How it works
 

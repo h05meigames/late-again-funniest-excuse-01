@@ -44,11 +44,27 @@
 //       satnav, which is the straight-faced excuse a boss actually hears
 //       (judge criterion 3): the machine misdirected me, I only obeyed it
 //       — and obeying it is what bought the stapler.
+//
+// REVISED v3 — fixes a real defect in the v2 line (revised in this session):
+//   WEAKNESS: the punch is buried mid-sentence. v2 ends "...and I bought a
+//   stapler before I noticed." — the laugh word, "stapler", lands 18
+//   characters before the end, and the tail "before I noticed" then deflates
+//   it: it explains the joke after telling it (judge criterion 2, lands on
+//   the first read — the reader has already got it) and it is logically
+//   shaky, since buying something at a till requires noticing it enough to
+//   pay. The line also keeps walking after its own punchline, so the laugh
+//   has nowhere to land (criterion 5, tight).
+//   FIX: cut the tail entirely and end the line ON the punch — "...and I
+//   walked out with a stapler." "Walked out with" is also more visual than
+//   the flat "bought": it shows him drifting through the shop and leaving
+//   with the evidence, which is the straight-faced image a boss actually
+//   pictures (criterion 3). v3 is 8 characters shorter (115 vs 123), one
+//   word fewer, and its last word is the punch itself.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Sorry I'm late — my satnav sent me to an office-supply shop instead of the office, and I bought a stapler before I noticed.";
+  "Sorry I'm late — my satnav sent me to an office-supply shop instead of the office, and I walked out with a stapler.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
